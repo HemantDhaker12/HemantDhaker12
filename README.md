@@ -1,18 +1,162 @@
-# 💫 About Me:
-👯 I'm looking to collaborate on<br><br>AI-powered backend systems, workflow automation projects, or open-source tools around FastAPI and event-driven architectures<br><br><br>🤝 I'm looking for help with<br><br>Scaling backend systems in production and exploring advanced LLM integration patterns<br><br><br>🌱 I'm currently learning<br><br>System design, distributed systems, and deeper LLM orchestration techniques<br><br><br>💬 Ask me about<br><br>Building automation pipelines with n8n, designing incident triage systems, or getting started with FastAPI + AI workflows<br><br><br>⚡ Fun fact<br><br>I built a live incident triage system with AI fallback logic 
 
+<h1 align="center">Hey, I'm Hemant Dhaker.</h1>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/hemantdhaker00/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/hemant-dhaker-a95044292) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/Puzzleheaded-Sky8567/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Hemant10191) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Hemant Dhaker) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hemantdhaker00@gmail.com) 
+<p align="center">
+  <b>Software Engineering · Backend Systems · Applied AI</b>
+</p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=HemantDhaker12&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=HemantDhaker12&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=HemantDhaker12&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<p align="center">
+  I build software that solves real problems, not just passes test cases.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hemant-dhaker-a95044292">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://x.com/Hemant10191">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+  <a href="mailto:hemantdhaker00@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=HemantDhaker12&style=for-the-badge&color=blueviolet"/>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=HemantDhaker12&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+I'm a Computer Science undergraduate (2027) working at the intersection of software engineering, backend infrastructure, and applied AI.
+
+My experience ranges from maintaining production applications and engineering e-commerce workflows to building intelligent systems where accuracy, reliability, and explainability matter.
+
+I'm particularly interested in the engineering behind AI — retrieval, orchestration, evaluation, deterministic validation, and everything that makes a model useful beyond a demo.
+
+- Independently managed 6 production websites across 8+ live client projects.
+- Built an explainable candidate ranking system for approximately 100,000 profiles.
+- Developed AI agents that combine LLM reasoning with deterministic business logic.
+- Currently exploring distributed systems, system design, and AI infrastructure.
+- Open to software engineering and applied AI opportunities.
+
+---
+
+## Selected Engineering Projects
+
+### AI Marketing Optimizer Agent
+
+An intelligent decision-making agent that analyzes advertising campaigns, optimizes budget allocation, and recommends marketing strategies under business constraints.
+
+- Evaluated across 500 requests.
+- Passed 41/41 internal evaluator tests.
+- Matched all 37 reference sample budget allocations.
+- Combined deterministic optimization with LLM reasoning.
+- Processed over 3 million tokens using free-tier APIs.
+
+`Python` `Gemini` `Groq` `OpenCV` `Agentic AI`
+
+### EDHC — Explainable AI Candidate Ranking
+
+A hybrid retrieval and ranking system designed to identify the top 100 candidates from approximately 100,000 profiles.
+
+- NDCG@100: **0.934**
+- Precision@100: **0.780**
+- CPU-only retrieval latency: **12.4 seconds**
+- Combined lexical retrieval, semantic search, and learning-to-rank.
+
+`Python` `BM25` `Sentence Transformers` `LightGBM` `RRF`
+
+### InvoiceGuard
+
+An AI-powered invoice processing and verification system designed to help finance teams identify extraction errors, duplicate invoices, and discrepancies before approval.
+
+- Passed 212 out of 216 evaluation checks.
+- Achieved 122/122 checks on existing test fixtures.
+- Combined AI extraction with deterministic verification.
+- Built human-in-the-loop approval and duplicate detection workflows.
+
+`Next.js` `TypeScript` `Gemini` `IndexedDB`
+
+### AI Incident Triage & Ops Alerting
+
+An event-driven automation system that filters duplicate incidents, classifies alerts, and supports operational decision-making.
+
+- Reduced alert noise by 46.5% in testing.
+- Implemented SHA-256-based deduplication.
+- Supported audit logging, event replay, and human overrides.
+
+`Python` `FastAPI` `n8n` `REST APIs`
+
+---
+
+## Technical Arsenal
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Backend & Web Engineering
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+### AI & Machine Learning
+
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+### Databases, Infrastructure & Automation
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## What I'm Exploring
+
+- Scalable backend architectures and distributed systems.
+- AI infrastructure and reliable LLM orchestration.
+- Hybrid retrieval and intelligent ranking systems.
+- Evaluation-driven AI development.
+- Developer tools and workflow automation.
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=HemantDhaker12&theme=github_dark&hide_border=true&show_icons=true&count_private=true"/>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=HemantDhaker12&theme=github-dark-blue&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=HemantDhaker12&theme=github_dark&hide_border=true&layout=compact"/>
+</p>
+
+---
+
+## Let's Connect
+
+I'm interested in working with people who care about engineering, solving difficult problems, and building products that people actually use.
+
+If you're building something interesting in AI infrastructure, developer tools, or software engineering, I'd love to hear about it.
+
+**Email:** hemantdhaker00@gmail.com
+
+<p align="center">
+  <i>There's a difference between making something work and engineering something that keeps working.</i>
+</p>
